@@ -5,6 +5,16 @@ All notable changes to this project will be documented in this file.
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/),
 and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
+## [v0.21.1] - 2026-11-30
+
+- build(deps): bump sumologic/sumologic-otel-collector from 0.163.0-sumo-0-ubi to 0.165.0-sumo-0-ubi in /sidecar/otelcol in the docker-base-images group ([#968](https://github.com/SumoLogic/tailing-sidecar/pull/968))
+
+- build(deps): bump ubi9/ubi from 9.8 to 9.9 in /operator in the docker-base-images group ([#967](https://github.com/SumoLogic/tailing-sidecar/pull/967))
+
+- fix(operator): bump golang.org/x/net to v0.63.0 to address CVEs ([#969](https://github.com/SumoLogic/tailing-sidecar/pull/969))
+
+
+
 ## [v0.21.0] - 2026-10-26
 
 - build(deps): bump sumologic/sumologic-otel-collector from 0.161.0-sumo-0-ubi to 0.163.0-sumo-0-ubi in /sidecar/otelcol in the docker-base-images group ([#961](https://github.com/SumoLogic/tailing-sidecar/pull/961))
