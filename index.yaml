@@ -22,9 +22,9 @@ entries:
     version: 0.111.0
   - apiVersion: v2
     appVersion: 0.21.2
-    created: "2026-12-18T07:11:55.774168533Z"
+    created: "2026-12-18T07:12:04.254742751Z"
     description: Installs Tailing Sidecar Operator
-    digest: dada4754dd624d70e722b4dcf6413b1f4ad6769adc07cb2d349f51ed376e2bb9
+    digest: b1da3f169c91cf2bc43e31672b1624b2e16433a0850597db3f46544a221118f4
     home: https://sumologic.github.io/tailing-sidecar
     icon: https://raw.githubusercontent.com/SumoLogic/tailing-sidecar/main/images/sumo_logic_logo.png
     keywords:
@@ -907,4 +907,4 @@ entries:
     urls:
     - https://sumologic.github.io/tailing-sidecar/tailing-sidecar-operator-0.1.0.tgz
     version: 0.1.0
-generated: "2026-12-18T07:11:55.773382173Z"
+generated: "2026-12-18T07:12:04.253847454Z"
