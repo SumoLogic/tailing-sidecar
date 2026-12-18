@@ -5,6 +5,28 @@ All notable changes to this project will be documented in this file.
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/),
 and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
+## [v0.21.2] - 2026-12-18
+
+- docs: add release process documentation ([#971](https://github.com/SumoLogic/tailing-sidecar/pull/971))
+
+- build(deps): bump renovatebot/github-action from 46.3.0 to 47.0.0 ([#972](https://github.com/SumoLogic/tailing-sidecar/pull/972))
+
+- build(deps): bump renovatebot/github-action from 47.0.0 to 48.0.0 ([#973](https://github.com/SumoLogic/tailing-sidecar/pull/973))
+
+- chore: add goat.conf (GOAT public repo ownership) ([#975](https://github.com/SumoLogic/tailing-sidecar/pull/975))
+
+- build(deps): bump alpine from 3.24.3 to 3.25.0 in /sidecar/otelcol in the docker-base-images group across 1 directory ([#974](https://github.com/SumoLogic/tailing-sidecar/pull/974))
+
+- build(deps): bump docker/login-action from 4.7.0 to 4.8.0 ([#966](https://github.com/SumoLogic/tailing-sidecar/pull/966))
+
+- build(deps): bump github.com/onsi/gomega from 1.44.0 to 1.45.0 in /operator ([#976](https://github.com/SumoLogic/tailing-sidecar/pull/976))
+
+- Revert "feat: add upgrade-tailing-sidecar Claude Code skill" ([#977](https://github.com/SumoLogic/tailing-sidecar/pull/977))
+
+- fix(operator): bump Go to 1.27.5, golang.org/x/net and k8s.io libs to address CVEs ([#979](https://github.com/SumoLogic/tailing-sidecar/pull/979))
+
+
+
 ## [v0.21.1] - 2026-11-30
 
 - build(deps): bump sumologic/sumologic-otel-collector from 0.163.0-sumo-0-ubi to 0.165.0-sumo-0-ubi in /sidecar/otelcol in the docker-base-images group ([#968](https://github.com/SumoLogic/tailing-sidecar/pull/968))
