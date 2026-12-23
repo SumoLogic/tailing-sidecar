@@ -2,6 +2,25 @@ apiVersion: v1
 entries:
   tailing-sidecar-operator:
   - apiVersion: v2
+    appVersion: 0.21.2-2-g7c952926c8af0b530ac15f53783807cba18b28b7
+    created: "2026-12-23T08:58:09.145503093Z"
+    description: Installs Tailing Sidecar Operator
+    digest: 6f9fe0b9bbe10c6b3ce22f6ad9b9b2e8997550b09864e0a90edb6c49ed38f419
+    home: https://sumologic.github.io/tailing-sidecar
+    icon: https://raw.githubusercontent.com/SumoLogic/tailing-sidecar/main/images/sumo_logic_logo.png
+    keywords:
+    - tailing-sidecar
+    - k8s-logging
+    - kubernetes-logging
+    - k8s-logs-pod
+    name: tailing-sidecar-operator
+    sources:
+    - https://github.com/SumoLogic/tailing-sidecar
+    type: application
+    urls:
+    - https://sumologic.github.io/tailing-sidecar/dev/tailing-sidecar-operator-0.21.2-2-g7c952926c8af0b530ac15f53783807cba18b28b7.tgz
+    version: 0.21.2-2-g7c952926c8af0b530ac15f53783807cba18b28b7
+  - apiVersion: v2
     appVersion: 0.21.2-1-g1ba347463ff2ada977928e9c424691d2d306724a
     created: "2026-12-21T06:15:27.043207982Z"
     description: Installs Tailing Sidecar Operator
@@ -10373,4 +10392,4 @@ entries:
     urls:
     - https://sumologic.github.io/tailing-sidecar/dev/tailing-sidecar-operator-0.1.0-11-g9b795153b2676a014237fdf785a4928269b738f1.tgz
     version: 0.1.0-11-g9b795153b2676a014237fdf785a4928269b738f1
-generated: "2026-12-21T06:15:27.042681525Z"
+generated: "2026-12-23T08:58:09.143832212Z"
